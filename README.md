@@ -20,4 +20,4 @@ Building reliable AI automation and agentic workflows — focused on preventing 
 ## Contact
 
 - **GitHub**: [@omarchencn-web](https://github.com/omarchencn-web)
-- **LinkedIn**: [Add your LinkedIn profile URL](https://www.linkedin.com/in/your-handle) *(placeholder — update with your real LinkedIn link)*
+- **LinkedIn**: [linkedin.com/in/yang-chen-a88462238](https://www.linkedin.com/in/yang-chen-a88462238/)
